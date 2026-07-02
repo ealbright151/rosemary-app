@@ -6,7 +6,7 @@
 //
 
 import SwiftUI
-
+import AVKit
 
 
 struct HomeView: View {
@@ -38,7 +38,14 @@ struct HomeView: View {
                                 
                             }
                         }
-                    
+                    Spacer()
+                    NavigationLink(destination: VideoPlayerView()) {
+                        Image(systemName: "play.circle.fill")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 70, height: 70)
+                            .tint(Color.white)
+                    }
                     Spacer()
                     HStack{
                         NavigationLink("About") {
